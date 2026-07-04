@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>VisualProductSearch.Repository</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VisualProductSearch.Domain\VisualProductSearch.Domain.csproj" />
+    <ProjectReference Include="..\VisualProductSearch.Infrastructure\VisualProductSearch.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

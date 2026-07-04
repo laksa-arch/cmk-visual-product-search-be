@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>VisualProductSearch.Api</RootNamespace>
+    <UserSecretsId>productsearch-api-secrets</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VisualProductSearch.Application\VisualProductSearch.Application.csproj" />
+    <ProjectReference Include="..\VisualProductSearch.Repository\VisualProductSearch.Repository.csproj" />
+    <ProjectReference Include="..\VisualProductSearch.Infrastructure\VisualProductSearch.Infrastructure.csproj" />
+    <ProjectReference Include="..\VisualProductSearch.Common\VisualProductSearch.Common.csproj" />
+    <ProjectReference Include="..\VisualProductSearch.Dto\VisualProductSearch.Dto.csproj" />
+  </ItemGroup>
+
+</Project>

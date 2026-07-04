@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>VisualProductSearch.Application</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="9.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VisualProductSearch.Domain\VisualProductSearch.Domain.csproj" />
+    <ProjectReference Include="..\VisualProductSearch.Dto\VisualProductSearch.Dto.csproj" />
+    <ProjectReference Include="..\VisualProductSearch.Common\VisualProductSearch.Common.csproj" />
+    <ProjectReference Include="..\VisualProductSearch.Repository\VisualProductSearch.Repository.csproj" />
+    <ProjectReference Include="..\VisualProductSearch.Infrastructure\VisualProductSearch.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
